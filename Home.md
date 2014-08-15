@@ -5,3 +5,14 @@ This board is based on PIC32MX150F128B DIP chip
 
 * 4 - channels step/dir stepper motor signals
 Step resolution: up to 40 kHz/channel
+* 5 - 5v digital inputs:
+    - 4 home limits
+    - 1 e-stop switch
+* 6 - 5v digital outputs:
+    - 1 enable output 
+    - spindle, mist and flood outputs
+    - 2 extra outputs if only 3 axes are used
+* 3.3v SPI i/o
+    - SPI clock speed of up to 8Mhz
+* LPT port pinout compatible
+* PICnc V2.1 supports pololu drivers
