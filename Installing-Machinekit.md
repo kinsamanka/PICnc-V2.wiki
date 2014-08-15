@@ -55,15 +55,15 @@
 
   ```
   sudo sh -c \
-  "cat >/etc/udev/rules.d/xenomai.rules<<EOF
+  'cat >/etc/udev/rules.d/xenomai.rules<<EOF
   # allow RW access to /dev/mem
   KERNEL=="mem", MODE="0660", GROUP="kmem" 
   # real-time heap device (Xenomai:rtheap)
-  KERNEL=="rtheap", MODE="0660", GROUP=="xenomai"
+  KERNEL=="rtheap", MODE="0660", GROUP="xenomai"
   # real-time pipe devices (Xenomai:rtpipe)
   KERNEL=="rtp[0-9]*", MODE="0660", GROUP="xenomai"
   EOF
-  "
+  '
   ```
 - Reboot
 
@@ -75,3 +75,5 @@
   ```
   latency-test
   ```
+
+##### NOTE: If cpufreq is running, make sure it is set to performance mode.
