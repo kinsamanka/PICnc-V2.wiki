@@ -9,9 +9,14 @@ The PIC32 firmware is compiled using the compiler provided by MPIDE running on a
    sudo mv mpide-*/hardware/pic32/compiler/pic32-tools /usr/local
    rm  mpide-*/ -r
    ```
+- Download source
+
+   ```
+   git clone https://github.com/kinsamanka/PICnc-V2.git
+   ```
 - Compile
    ```
-   cd <firmware dir>
+   cd PICnc-V2/firmware
 
    make
    ```
