@@ -4,7 +4,7 @@ PICnc is a PIC32 based expansion board designed primarily for MachineKit applica
 This board is based on PIC32MX150F128B DIP chip
 
 * 4 - channels step/dir stepper motor signals
-Step resolution: up to 40 kHz/channel
+Step resolution: up to 40 kHz per channel
 * 5 - 5v digital inputs:
     - 4 home limits
     - 1 e-stop switch
