@@ -24,4 +24,4 @@ Monitor the ```picnc.axis.0.position-fb``` signal and issue the following comman
 setp picnc.axis.0.position-cmd 1000
 ```
 
-The position feedback should slowly approach 1000 if everythins is OK.
+The position feedback should slowly approach 1000 if everything is OK.
