@@ -14,5 +14,6 @@ Step resolution: up to 40 kHz per channel
     - 2 extra outputs if only 3 axes are used
 * 3.3v SPI i/o
     - SPI clock speed of up to 8Mhz
-* LPT port pinout compatible
+* Xylotex LPT port pinout compatible 
+* Can be changed to Sherline compatible pinout by changing the firmware
 * PICnc V2.1 supports pololu drivers
